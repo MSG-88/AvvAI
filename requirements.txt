@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+httpx
+pydantic
+pydantic-settings
+streamlit
+requests
+faiss-cpu
+numpy
+pandas
+pypdf
+python-docx
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+cryptography
+python-dateutil

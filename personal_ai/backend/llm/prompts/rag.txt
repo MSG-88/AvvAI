@@ -1,0 +1,7 @@
+Use the following retrieved context to answer. If the context is insufficient, state what else is needed and avoid hallucination.
+
+Context:
+{context}
+
+Question:
+{question}

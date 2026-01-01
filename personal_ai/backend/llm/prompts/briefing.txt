@@ -1,0 +1,8 @@
+Generate a concise daily briefing. Include:
+- Upcoming deadlines and expiries
+- Important/unread emails
+- Spending summary and anomalies
+- Document alerts or changes
+- Suggested next actions
+
+Tone: warm, direct, one-liners. Limit to 6-8 bullets.
